@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Snapshot — Escalated Case | 2026-08-02 s/d 2026-08-08</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;}html,body{margin:0;padding:0;}
+body{background:#F3F5FB;color:#0A1F1B;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh;}
+.ro-banner{background:linear-gradient(135deg,#009980,#00B89A,#00D4B0);color:#fff;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,0.18);}
+.ro-left{display:flex;align-items:center;gap:12px;}
+.ro-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;}
+.ro-sub{font-size:11px;opacity:.7;margin-top:1px;}
+.ro-pill{background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.22);border-radius:999px;padding:4px 12px;font-size:11.5px;display:inline-flex;align-items:center;gap:5px;}
+.ro-pill b{color:#FDE68A;}
+.wrap{display:flex;flex:1;}
+.sidebar{width:236px;flex-shrink:0;background:#0A1F1B;color:#fff;display:flex;flex-direction:column;padding:22px 16px;min-height:100vh;}
+.brand{display:flex;align-items:center;gap:10px;padding:0 8px 22px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:18px;}
+.bm{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#00D4B0,#00B89A 55%,#009980);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;color:#fff;}
+.brand strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:14px;}
+.brand span{display:block;font-size:10px;color:rgba(255,255,255,0.45);text-transform:uppercase;letter-spacing:.6px;margin-top:1px;}
+nav{display:flex;flex-direction:column;gap:3px;}
+.nb{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;color:rgba(255,255,255,0.68);border:none;background:transparent;width:100%;text-align:left;font-size:13px;font-weight:500;cursor:pointer;font-family:'Inter',sans-serif;transition:background .15s,color .15s;}
+.nb:hover{background:rgba(255,255,255,0.06);color:#fff;}
+.nb.on{background:rgba(255,255,255,0.1);color:#fff;}
+.nb .d{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.5;flex-shrink:0;}
+.nb.on .d{background:#00D4B0;opacity:1;}
+.ro-tag{font-size:10.5px;color:rgba(255,255,255,0.3);text-align:center;padding:14px 0 0;border-top:1px solid rgba(255,255,255,0.07);margin-top:auto;}
+.main{flex:1;min-width:0;padding:22px 32px 60px;}
+.view{display:none;}.view.on{display:block;}
+.topbar{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:22px;gap:16px;flex-wrap:wrap;}
+.topbar h1{font-family:'Space Grotesk',sans-serif;font-size:22px;margin:0 0 4px;letter-spacing:-.2px;}
+.topbar p{margin:0;color:#4B5870;font-size:13px;}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #C5E4DF;padding:6px 12px;border-radius:999px;font-size:12px;color:#4B5870;}
+.pill b{color:#0A1F1B;font-weight:600;}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#C5E4DF;border:1px solid #C5E4DF;border-radius:14px;overflow:hidden;margin-bottom:20px;box-shadow:0 1px 3px rgba(0,80,65,0.06),0 6px 18px -10px rgba(0,80,65,0.10);}
+.sc{background:#fff;padding:17px 20px;}
+.sc .lb{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:#4B5870;margin-bottom:7px;display:flex;align-items:center;gap:5px;}
+.sc .vl{font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600;letter-spacing:-.3px;}
+.sc .sb{font-size:11.5px;color:#4B5870;margin-top:4px;}
+.sc.ac{background:linear-gradient(155deg,#009980,#00B89A 60%,#00D4B0);color:#fff;}
+.sc.ac .lb,.sc.ac .sb{color:rgba(255,255,255,.6);}
+.g2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-bottom:16px;}
+.g2eq{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+.card{background:#fff;border:1px solid #C5E4DF;border-radius:14px;padding:18px 20px;box-shadow:0 1px 3px rgba(0,80,65,0.06),0 6px 18px -10px rgba(0,80,65,0.10);}
+.ch{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;}
+.ch h3{font-family:'Space Grotesk',sans-serif;font-size:14px;margin:0;font-weight:600;}
+.ch .mt{font-size:11.5px;color:#4B5870;}
+.dw{display:flex;align-items:center;gap:20px;}
+.dn{width:124px;height:124px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;position:relative;}
+.dn::after{content:'';position:absolute;width:76px;height:76px;border-radius:50%;background:#fff;}
+.dc{position:relative;z-index:1;text-align:center;}
+.dc b{font-family:'Space Grotesk',sans-serif;font-size:18px;display:block;}
+.dc span{font-size:9px;color:#4B5870;text-transform:uppercase;letter-spacing:.5px;}
+.li{display:flex;align-items:center;gap:8px;font-size:12.5px;margin-bottom:8px;}
+.li .sw{width:9px;height:9px;border-radius:3px;flex-shrink:0;}
+.li b{margin-left:auto;font-family:monospace;font-size:12px;padding-left:12px;}
+.tbwrap{overflow:auto;border:1px solid #C5E4DF;border-radius:10px;}
+.tbl{border-collapse:collapse;width:100%;min-width:860px;}
+.tbl thead th{background:#FAFBFE;font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;color:#4B5870;padding:10px 13px;border-bottom:1px solid #C5E4DF;text-align:left;white-space:nowrap;font-weight:600;}
+.tbl tbody td{padding:10px 13px;font-size:12.5px;border-bottom:1px solid #EEF1F8;color:#0A1F1B;vertical-align:top;}
+.tbl tbody tr:last-child td{border-bottom:none;}
+.tbl tbody tr:hover td{background:#FAFBFE;}
+.stl{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:12.5px;margin:16px 0 10px;display:flex;align-items:center;gap:8px;}
+.overdue-c{border-color:#FBBF24!important;background:linear-gradient(180deg,#FFFBEB,#fff 65%)!important;}
+.sep{border-top:1px dashed #C5E4DF;margin-top:16px;padding-top:16px;}
+.toolbar{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;}
+.seg{display:flex;background:#fff;border:1px solid #C5E4DF;border-radius:10px;padding:3px;gap:2px;}
+.sb{border:none;background:transparent;padding:7px 14px;border-radius:7px;font-size:12.5px;font-weight:500;color:#4B5870;cursor:pointer;font-family:'Inter',sans-serif;display:flex;align-items:center;gap:6px;transition:background .15s,color .15s;}
+.sb:hover{background:#F3F5FB;color:#0A1F1B;}
+.sb.on{background:#0A1F1B;color:#fff;}
+.sb .cnt{font-family:monospace;font-size:11px;opacity:.75;}
+.sb.on .cnt{opacity:1;}
+.info-lbl{font-size:12px;color:#4B5870;}
+.no-result{padding:40px;text-align:center;color:#4B5870;font-size:13px;background:#fff;border:1px solid #C5E4DF;border-radius:14px;}
+.cat-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #C5E4DF;border-radius:10px;padding:10px 14px;margin-bottom:12px;}
+.cat-lbl{font-size:11.5px;font-weight:600;color:#4B5870;white-space:nowrap;flex-shrink:0;}
+.cat-pills{display:flex;flex-wrap:wrap;gap:6px;}
+.cp{border:1px solid #C5E4DF;background:#F3F5FB;color:#4B5870;border-radius:999px;padding:5px 14px;font-size:12px;font-weight:500;cursor:pointer;font-family:'Inter',sans-serif;white-space:nowrap;transition:all .15s;}
+.cp:hover{border-color:#00B89A;color:#00B89A;background:#E0F7F4;}
+.cp.on{background:#00B89A;color:#fff;border-color:#00B89A;font-weight:600;}</style>
+</head>
+<body>
+
+<div class="ro-banner">
+  <div class="ro-left">
+    <span style="font-size:22px;">🔒</span>
+    <div><div class="ro-title">Escalated Case — Snapshot</div><div class="ro-sub">Read-only · Tidak dapat diubah</div></div>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+    <span class="ro-pill">📅 <b>2026-08-02 s/d 2026-08-08</b></span>
+    <span class="ro-pill">📁 CS: <b>9</b> · Settlement: <b>18</b></span>
+    <span class="ro-pill">🕐 <b>Minggu, 09 Agustus 2026 pukul 04.24</b></span>
+  </div>
+</div>
+
+<div class="wrap">
+<aside class="sidebar">
+  <div class="brand">
+    <div class="bm">EC</div>
+    <div><strong>Escalated Case</strong><span>Snapshot</span></div>
+  </div>
+  <nav>
+    <button class="nb on" onclick="sw('dash',this)"><span class="d"></span>Dashboard Master</button>
+    <button class="nb" onclick="sw('cs',this)"><span class="d"></span>CS to Settlement</button>
+    <button class="nb" onclick="sw('st',this)"><span class="d"></span>Settlement to CS</button>
+  </nav>
+  <div class="ro-tag">🔒 READ ONLY SNAPSHOT</div>
+</aside>
+
+<main class="main">
+
+<!-- ===== DASHBOARD ===== -->
+<section class="view on" id="v-dash">
+  <div class="topbar">
+    <div><h1>Dashboard Master</h1><p>Snapshot · Rentang: <b>2026-08-02 s/d 2026-08-08</b></p></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <span class="pill">📊 <b>27</b> total case</span>
+      <span class="pill" style="color:#D69A1F;">⏳ <b>3</b> pending</span>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="sc ac"><div class="lb">Total Case</div><div class="vl">27</div><div class="sb">9 CS · 18 Settlement</div></div>
+    <div class="sc"><div class="lb"><span style="width:7px;height:7px;border-radius:2px;background:#0E9E86;display:inline-block;"></span>Done</div><div class="vl">24</div><div class="sb">89% selesai</div></div>
+    <div class="sc"><div class="lb"><span style="width:7px;height:7px;border-radius:2px;background:#D69A1F;display:inline-block;"></span>Pending</div><div class="vl">3</div><div class="sb">11% menunggu</div></div>
+    <div class="sc"><div class="lb"><span style="width:7px;height:7px;border-radius:2px;background:#D6483F;display:inline-block;"></span>Closed</div><div class="vl">0</div><div class="sb">0% ditutup</div></div>
+  </div>
+
+  <div class="g2">
+    <div class="card"><div class="ch"><h3>Case per Kategori</h3><span class="mt">Diurutkan terbanyak</span></div>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;">
+      <div style="width:200px;flex-shrink:0;font-size:12.5px;display:flex;justify-content:space-between;">
+        <span>Deposit IDR</span><span style="font-family:monospace;color:#4B5870;font-size:11.5px;">15</span>
+      </div>
+      <div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;">
+        <div style="width:100%;height:100%;border-radius:5px;background:linear-gradient(90deg,#00D4B0,#00B89A);"></div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;">
+      <div style="width:200px;flex-shrink:0;font-size:12.5px;display:flex;justify-content:space-between;">
+        <span>Refund IDR</span><span style="font-family:monospace;color:#4B5870;font-size:11.5px;">6</span>
+      </div>
+      <div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;">
+        <div style="width:40%;height:100%;border-radius:5px;background:linear-gradient(90deg,#00D4B0,#00B89A);"></div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;">
+      <div style="width:200px;flex-shrink:0;font-size:12.5px;display:flex;justify-content:space-between;">
+        <span>Receive Coin Listed (Settlement)</span><span style="font-family:monospace;color:#4B5870;font-size:11.5px;">4</span>
+      </div>
+      <div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;">
+        <div style="width:27%;height:100%;border-radius:5px;background:linear-gradient(90deg,#00D4B0,#00B89A);"></div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;">
+      <div style="width:200px;flex-shrink:0;font-size:12.5px;display:flex;justify-content:space-between;">
+        <span>Withdraw IDR</span><span style="font-family:monospace;color:#4B5870;font-size:11.5px;">1</span>
+      </div>
+      <div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;">
+        <div style="width:7%;height:100%;border-radius:5px;background:linear-gradient(90deg,#00D4B0,#00B89A);"></div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;">
+      <div style="width:200px;flex-shrink:0;font-size:12.5px;display:flex;justify-content:space-between;">
+        <span>Deposit USD</span><span style="font-family:monospace;color:#4B5870;font-size:11.5px;">1</span>
+      </div>
+      <div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;">
+        <div style="width:7%;height:100%;border-radius:5px;background:linear-gradient(90deg,#00D4B0,#00B89A);"></div>
+      </div>
+    </div></div>
+    <div class="card"><div class="ch"><h3>Komposisi Status</h3><span class="mt">Seluruh flow</span></div>
+      <div class="dw">
+        <div class="dn" style="background:conic-gradient(#0E9E86 0deg 320.40000000000003deg,#D69A1F 320.40000000000003deg 360deg,#D6483F 360deg 360deg);"><div class="dc"><b>89%</b><span>Done</span></div></div>
+        <div><div class="li"><span class="sw" style="background:#0E9E86;"></span>Done<b>24</b></div><div class="li"><span class="sw" style="background:#D69A1F;"></span>Pending<b>3</b></div><div class="li"><span class="sw" style="background:#D6483F;"></span>Closed<b>0</b></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="g2eq">
+    <div class="card"><div class="ch"><h3>CS → Settlement</h3><span class="mt">9 case</span></div><div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;"><span style="width:120px;font-size:12.5px;">Done</span><div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;"><div style="width:100%;height:100%;background:linear-gradient(90deg,#0E9E86,#11B796);border-radius:5px;"></div></div><span style="font-family:monospace;font-size:12px;width:28px;text-align:right;">9</span></div><div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;"><span style="width:120px;font-size:12.5px;">Pending</span><div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;"><div style="width:0%;height:100%;background:linear-gradient(90deg,#D69A1F,#E8B448);border-radius:5px;"></div></div><span style="font-family:monospace;font-size:12px;width:28px;text-align:right;">0</span></div><div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;"><span style="width:120px;font-size:12.5px;">Closed</span><div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;"><div style="width:0%;height:100%;background:linear-gradient(90deg,#D6483F,#E36F67);border-radius:5px;"></div></div><span style="font-family:monospace;font-size:12px;width:28px;text-align:right;">0</span></div><div style="padding-top:12px;border-top:1px dashed #C5E4DF;display:flex;justify-content:space-between;font-size:12.5px;color:#4B5870;"><span>Total Nilai</span><b style="font-family:monospace;color:#0A1F1B;">Rp81jt</b></div></div>
+    <div class="card"><div class="ch"><h3>Settlement → CS</h3><span class="mt">18 case</span></div><div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;"><span style="width:120px;font-size:12.5px;">Done</span><div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;"><div style="width:83.33333333333334%;height:100%;background:linear-gradient(90deg,#0E9E86,#11B796);border-radius:5px;"></div></div><span style="font-family:monospace;font-size:12px;width:28px;text-align:right;">15</span></div><div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;"><span style="width:120px;font-size:12.5px;">Pending</span><div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;"><div style="width:16.666666666666664%;height:100%;background:linear-gradient(90deg,#D69A1F,#E8B448);border-radius:5px;"></div></div><span style="font-family:monospace;font-size:12px;width:28px;text-align:right;">3</span></div><div style="display:flex;align-items:center;gap:10px;margin-bottom:11px;"><span style="width:120px;font-size:12.5px;">Closed</span><div style="flex:1;height:9px;background:#EEF1F8;border-radius:5px;overflow:hidden;"><div style="width:0%;height:100%;background:linear-gradient(90deg,#D6483F,#E36F67);border-radius:5px;"></div></div><span style="font-family:monospace;font-size:12px;width:28px;text-align:right;">0</span></div><div style="padding-top:12px;border-top:1px dashed #C5E4DF;display:flex;justify-content:space-between;font-size:12.5px;color:#4B5870;"><span>Total Nilai</span><b style="font-family:monospace;color:#0A1F1B;">Rp3M</b></div></div>
+  </div>
+
+  <!-- Recap Pending -->
+  <div class="card" style="margin-top:16px;padding:0;">
+    <div class="ch" style="padding:18px 20px 14px;border-bottom:1px solid #C5E4DF;margin-bottom:0;">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <span style="font-size:18px;">📋</span><h3 style="margin:0;">Recap Weekly Pending</h3>
+        <span style="background:#E0F7F4;color:#00977E;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;font-family:monospace;">0 CS</span>
+        <span style="background:#EDE9FE;color:#7C3AED;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;font-family:monospace;">3 Settlement</span>
+      </div>
+      <span class="mt">Hanya case berstatus Pending</span>
+    </div>
+    <div style="padding:14px 20px 18px;">
+      <div class="stl"><span style="width:10px;height:10px;border-radius:50%;background:#2A4DD0;display:inline-block;"></span>CS → Settlement (0)</div>
+      <div class="tbwrap"><table class="tbl"><thead><tr><th>UID</th><th>Kategori</th><th>User's Name</th><th>IDR Amount</th><th>Asset Amount</th><th>Withdraw To</th><th>Metode Transfer</th><th>Created</th><th>Last Modified</th><th>Komentar</th></tr></thead><tbody><tr><td colspan="10" style="text-align:center;padding:28px;color:#4B5870;">✅ Tidak ada case Pending</td></tr></tbody></table></div>
+      <div class="sep">
+        <div class="stl"><span style="width:10px;height:10px;border-radius:50%;background:#7C3AED;display:inline-block;"></span>Settlement → CS (3)</div>
+        <div class="tbwrap"><table class="tbl"><thead><tr><th>UID</th><th>Name</th><th>Amount</th><th>Asset Type</th><th>Created Date</th><th>Notes</th><th>Komentar</th></tr></thead><tbody><tr>
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2888758298</td>
+    <td style="font-weight:600;white-space:nowrap;">Ir Agus Darmadi</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp10.000.072</td>
+    <td>—</td>
+    <td style="white-space:nowrap;">6/8/2026 13:38</td>
+    <td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;">guys. minta tolong ke user untuk submit nominal Deposit IDR ke Bank Mandiri sesuai nominal transfer ya sejumlah Rp 10,000,072, karna saat ini yang user submit sejumlah Rp100.000.072. Terima kasih</td>
+    <td><div style="background:#E0F7F4;border-left:3px solid #00B89A;border-radius:7px;padding:5px 9px;font-size:12px;max-width:210px;white-space:pre-wrap;word-break:break-word;">User melakukan submit beda nominal sehingga saat ini sedang menunggu konfirmasi</div></td>
+  </tr><tr>
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">4093083990</td>
+    <td style="font-weight:600;white-space:nowrap;">Muhammad Fadillah</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp3.000.206</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">5/8/2026 17:15</td>
+    <td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;">User ini melakukan deposit ke Mandiri Reku tetapi tetapi pada mutasi tidak ada namanya, boleh informasikan ke usernya untuk melapirkan bukti transfer yang memperlihatkan nama user tsersbut dan nominal yang sesuai.</td>
+    <td><div style="background:#E0F7F4;border-left:3px solid #00B89A;border-radius:7px;padding:5px 9px;font-size:12px;max-width:210px;white-space:pre-wrap;word-break:break-word;">Deposit ke Mandiri tidak ada nama pada mutasi sedang di follow up</div></td>
+  </tr><tr>
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">1369271883</td>
+    <td style="font-weight:600;white-space:nowrap;">Muhammad Bintang Nugraha Putra Hadiyana</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp300.000</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">2/8/2026 12:13</td>
+    <td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;">User transfer ke Bank Mandiri Reku senilai Rp300.000,- tolong mintakan bukti transfer yang tertera nama jelas agar bisa dibantu submit manual</td>
+    <td><div style="background:#E0F7F4;border-left:3px solid #00B89A;border-radius:7px;padding:5px 9px;font-size:12px;max-width:210px;white-space:pre-wrap;word-break:break-word;">Sedang dilakukan follow up nama pada mutasi tidak tertera</div></td>
+  </tr></tbody></table></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Overdue -->
+  <div class="card overdue-c" style="margin-top:16px;">
+    <div class="ch">
+      <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:18px;">⏰</span><h3 style="margin:0;">Durasi Melebihi 1×24 Jam</h3>
+        <span style="background:#10B981;color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;font-family:monospace;">0</span></div>
+      <span class="mt">Berdasarkan Waktu Proses</span>
+    </div>
+    <div class="tbwrap"><table class="tbl"><thead><tr><th>UID</th><th>Nama User</th><th>Kategori</th><th>Status</th><th>Waktu Proses</th><th>Dibuat</th><th>Nilai IDR</th></tr></thead><tbody><tr><td colspan="7" style="text-align:center;padding:28px;color:#166534;">✅ Tidak ada case melebihi 1×24 jam</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<!-- ===== CS TO SETTLEMENT ===== -->
+<section class="view" id="v-cs">
+  <div class="topbar">
+    <div><h1>CS to Settlement</h1><p>Snapshot · Filter Kategori &amp; Status tersedia</p></div>
+    <span class="pill">📁 <b>9</b> case</span>
+  </div>
+  <!-- Category filter -->
+  <div class="cat-bar">
+    <span class="cat-lbl">Kategori:</span>
+    <div class="cat-pills" id="cs-cat-pills"><button class="cp on" data-cat="">Semua <span style="font-size:10px;opacity:.7;">(9)</span></button><button class="cp" data-cat="Deposit IDR">Deposit IDR <span style="font-size:10px;opacity:.7;">(4)</span></button><button class="cp" data-cat="Receive Coin Listed (Settlement)">Receive Coin Listed (Settlement) <span style="font-size:10px;opacity:.7;">(4)</span></button><button class="cp" data-cat="Withdraw IDR">Withdraw IDR <span style="font-size:10px;opacity:.7;">(1)</span></button></div>
+  </div>
+  <!-- Status filter -->
+  <div class="toolbar">
+    <div class="seg" id="cs-seg">
+      <button class="sb on" data-status="">Semua <span class="cnt">9</span></button>
+      <button class="sb" data-status="Done">Done <span class="cnt">9</span></button>
+      <button class="sb" data-status="Pending">Pending <span class="cnt">0</span></button>
+      <button class="sb" data-status="Closed">Closed <span class="cnt">0</span></button>
+    </div>
+    <span class="info-lbl" id="cs-info">Menampilkan 9 case</span>
+  </div>
+  <div class="tbwrap" style="border-radius:14px;box-shadow:0 1px 3px rgba(0,80,65,0.06),0 6px 18px -10px rgba(0,80,65,0.10);">
+    <table class="tbl" id="cs-tbl">
+      <thead><tr><th>UID</th><th>Status</th><th>Kategori</th><th>User's Name</th><th>IDR Amount</th><th>Created</th><th>Last Modified</th><th>Duration</th><th>Asset Type</th><th>Asset Amount</th><th>Waktu Proses</th><th>Withdraw To</th><th>Metode Transfer</th><th>Komentar</th></tr></thead>
+      <tbody><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">3385998300</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Deposit IDR</td>
+    <td style="font-weight:600;white-space:nowrap;">Irwan</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp5.000.003</td>
+    <td style="white-space:nowrap;">2/8/2026 03:04</td>
+    <td style="white-space:nowrap;">2/8/2026 03:10</td>
+    <td style="white-space:nowrap;">0:06</td>
+    <td>—</td>
+    <td style="font-family:monospace;">—</td>
+    <td style="white-space:nowrap;">2j 49m</td>
+    <td>—</td>
+    <td>Transfer Bank BCA</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2613749876</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Deposit IDR</td>
+    <td style="font-weight:600;white-space:nowrap;">PT smart follow service account</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp34.900.147</td>
+    <td style="white-space:nowrap;">3/8/2026 10:01</td>
+    <td style="white-space:nowrap;">3/8/2026 10:14</td>
+    <td style="white-space:nowrap;">0:13</td>
+    <td>—</td>
+    <td style="font-family:monospace;">—</td>
+    <td style="white-space:nowrap;">2j 18m</td>
+    <td>—</td>
+    <td>Transfer Bank Mandiri</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">1668282929</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Deposit IDR</td>
+    <td style="font-weight:600;white-space:nowrap;">Gusman Helfis</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp1.000.000</td>
+    <td style="white-space:nowrap;">5/8/2026 09:24</td>
+    <td style="white-space:nowrap;">5/8/2026 09:27</td>
+    <td style="white-space:nowrap;">0:03</td>
+    <td>—</td>
+    <td style="font-family:monospace;">—</td>
+    <td style="white-space:nowrap;">1j 30m</td>
+    <td>—</td>
+    <td>Transfer Bank Mandiri</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2187192021</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Deposit IDR</td>
+    <td style="font-weight:600;white-space:nowrap;">Agus Nur Ikhsan</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp40.000.937</td>
+    <td style="white-space:nowrap;">8/8/2026 18:53</td>
+    <td style="white-space:nowrap;">8/8/2026 19:06</td>
+    <td style="white-space:nowrap;">0:12</td>
+    <td>—</td>
+    <td style="font-family:monospace;">—</td>
+    <td style="white-space:nowrap;">9m</td>
+    <td>—</td>
+    <td>Transfer Bank Mandiri</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Withdraw IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">1530621809</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Withdraw IDR</td>
+    <td style="font-weight:600;white-space:nowrap;">Abd. Wahid</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp127.834</td>
+    <td style="white-space:nowrap;">6/8/2026 15:55</td>
+    <td style="white-space:nowrap;">7/8/2026 13:13</td>
+    <td style="white-space:nowrap;">21:18</td>
+    <td>—</td>
+    <td style="font-family:monospace;">—</td>
+    <td style="white-space:nowrap;">1j 0m</td>
+    <td>Bank BNI</td>
+    <td>—</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Receive Coin Listed (Settlement)">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">327068631</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Receive Coin Listed (Settlement)</td>
+    <td style="font-weight:600;white-space:nowrap;">M Atailah</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">—</td>
+    <td style="white-space:nowrap;">4/8/2026 08:55</td>
+    <td style="white-space:nowrap;">4/8/2026 09:02</td>
+    <td style="white-space:nowrap;">0:07</td>
+    <td>SOL</td>
+    <td style="font-family:monospace;">0.1 SOL</td>
+    <td style="white-space:nowrap;">1j 55m</td>
+    <td>—</td>
+    <td>—</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Receive Coin Listed (Settlement)">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">468404223</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Receive Coin Listed (Settlement)</td>
+    <td style="font-weight:600;white-space:nowrap;">Gun Gun Palgunadi</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">—</td>
+    <td style="white-space:nowrap;">4/8/2026 21:17</td>
+    <td style="white-space:nowrap;">4/8/2026 21:55</td>
+    <td style="white-space:nowrap;">0:37</td>
+    <td>SOL</td>
+    <td style="font-family:monospace;">0.02030226</td>
+    <td style="white-space:nowrap;">1j 42m</td>
+    <td>—</td>
+    <td>—</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Receive Coin Listed (Settlement)">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">3896800575</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Receive Coin Listed (Settlement)</td>
+    <td style="font-weight:600;white-space:nowrap;">Bunyani</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">—</td>
+    <td style="white-space:nowrap;">7/8/2026 00:15</td>
+    <td style="white-space:nowrap;">7/8/2026 09:12</td>
+    <td style="white-space:nowrap;">8:57</td>
+    <td>XRP</td>
+    <td style="font-family:monospace;">10</td>
+    <td style="white-space:nowrap;">52m</td>
+    <td>—</td>
+    <td>—</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Receive Coin Listed (Settlement)">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">1375504915</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="white-space:nowrap;">Receive Coin Listed (Settlement)</td>
+    <td style="font-weight:600;white-space:nowrap;">Endang Supriyatna</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">—</td>
+    <td style="white-space:nowrap;">8/8/2026 09:29</td>
+    <td style="white-space:nowrap;">8/8/2026 10:41</td>
+    <td style="white-space:nowrap;">1:12</td>
+    <td>SOL</td>
+    <td style="font-family:monospace;">0.05012896</td>
+    <td style="white-space:nowrap;">18m</td>
+    <td>—</td>
+    <td>—</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr></tbody>
+    </table>
+    <div class="no-result" id="cs-empty" style="display:none;">Tidak ada case yang cocok dengan filter ini.</div>
+  </div>
+</section>
+
+<!-- ===== SETTLEMENT TO CS ===== -->
+<section class="view" id="v-st">
+  <div class="topbar">
+    <div><h1>Settlement to CS</h1><p>Snapshot · Filter Kategori &amp; Status tersedia</p></div>
+    <span class="pill">📁 <b>18</b> case</span>
+  </div>
+  <!-- Category filter -->
+  <div class="cat-bar">
+    <span class="cat-lbl">Kategori:</span>
+    <div class="cat-pills" id="st-cat-pills"><button class="cp on" data-cat="">Semua <span style="font-size:10px;opacity:.7;">(18)</span></button><button class="cp" data-cat="Deposit IDR">Deposit IDR <span style="font-size:10px;opacity:.7;">(11)</span></button><button class="cp" data-cat="Deposit USD">Deposit USD <span style="font-size:10px;opacity:.7;">(1)</span></button><button class="cp" data-cat="Refund IDR">Refund IDR <span style="font-size:10px;opacity:.7;">(6)</span></button></div>
+  </div>
+  <!-- Status filter -->
+  <div class="toolbar">
+    <div class="seg" id="st-seg">
+      <button class="sb on" data-status="">Semua <span class="cnt">18</span></button>
+      <button class="sb" data-status="Done">Done <span class="cnt">15</span></button>
+      <button class="sb" data-status="Pending">Pending <span class="cnt">3</span></button>
+      <button class="sb" data-status="Closed">Closed <span class="cnt">0</span></button>
+    </div>
+    <span class="info-lbl" id="st-info">Menampilkan 18 case</span>
+  </div>
+  <div class="tbwrap" style="border-radius:14px;box-shadow:0 1px 3px rgba(0,80,65,0.06),0 6px 18px -10px rgba(0,80,65,0.10);">
+    <table class="tbl" id="st-tbl">
+      <thead><tr><th>UID</th><th>Status</th><th>Name</th><th>Amount</th><th>Asset Type</th><th>Created Date</th><th>Request By</th><th>Notes</th><th>Komentar</th></tr></thead>
+      <tbody><tr data-status="Done" data-cat="Refund IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">284156275</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Fahmy Indra Setiyawan</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp2.551.617</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">8/8/2026 21:20</td>
+    <td>Ahmad Dodi</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">Boleh bantu kirimkan ticket ke user, karena melakukan transfer bank ke Bank BCA kita tapi beda nama, boleh bantu diminta rekening pengirim dan bukti transfernya untuk kita refund ya,
+
+Terima kasih.
+
+Internal informasi : user melakukan transfer atas nama MALIHATUN</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Refund IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2564745849</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">PT ALGORITMA TEKNOLOGI NUSANTARA</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp125.000.541</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">7/8/2026 16:15</td>
+    <td>Budhi Hendratama</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User ini melakukan deposit Transfer beda nama ke BCA sehingga depositnya perlu kami kembalikan ke rekening yang melakukan transfer tolong minta data - data user tersebut untuk di Refund.</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">183799877</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Kevin Hutanto</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp2.600.000.014</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">7/8/2026 14:16</td>
+    <td>Budhi Hendratama</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User ini melakukan deposit Transfer tanpa nama ke BCA sehingga depositnya perlu kami konfirmasi yang melakukan transfer, tolong minta data - data user tersebut untuk di lakukan pengecekan ya.</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2613749876</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">PT smart follow service account</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp2.500.042</td>
+    <td>—</td>
+    <td style="white-space:nowrap;">7/8/2026 08:17</td>
+    <td>Lucia Ristania</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">Halo team, tolong create ticket ke user ini untuk melampirkan bukti transfer dari Deposit IDR ke Mandiri Reku, karena di mutasi tidak ada keterangan nama pengirimnya ya, thank you.</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">3453410346</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Renaldi Natanael</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp125.000.000</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">6/8/2026 23:23</td>
+    <td>Ilham Hermawan Hidayat</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User melakukan Transfer ke BCA Reku tanpa melakukan Submit Form Deposit IDR, tolong kirimkan ke user untuk melakukan submit form deposit, beserta minta bukti transfernya ya
+
+Notes : mohon untuk nominalnya jangan di infokan ya</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2888758298</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Ir Agus Darmadi</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp50.000.430</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">6/8/2026 14:06</td>
+    <td>Fito Afredo Gultom</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">Hello team, tolong create ticket ke user ini untuk melakukan submit Deposit IDR ulang ke Bank MANDIRI Reku ya.
+
+FYI: user ini transfer dana ke Mandiri sebesar Rp10,000,072 dan Rp50,000,430. Tetapi user malah submit Deposit IDR ke Bank BCA. Tolong mintain bukti transfernya dari kedua transaksi itu yaa, thanks.</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Pending" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2888758298</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#FCF1DA;color:#D69A1F"><span style="width:5px;height:5px;border-radius:50%;background:#D69A1F;display:inline-block;"></span>Pending</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Ir Agus Darmadi</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp10.000.072</td>
+    <td>—</td>
+    <td style="white-space:nowrap;">6/8/2026 13:38</td>
+    <td>Lucia Ristania</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">guys. minta tolong ke user untuk submit nominal Deposit IDR ke Bank Mandiri sesuai nominal transfer ya sejumlah Rp 10,000,072, karna saat ini yang user submit sejumlah Rp100.000.072. Terima kasih</td>
+    <td><div style="background:#E0F7F4;border-left:3px solid #00B89A;border-radius:7px;padding:5px 9px;font-size:12px;max-width:210px;white-space:pre-wrap;word-break:break-word;">User melakukan submit beda nominal sehingga saat ini sedang menunggu konfirmasi</div></td>
+  </tr><tr data-status="Done" data-cat="Refund IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">1730766921</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">M Wulan Puspitasari</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp5.000.136</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">5/8/2026 21:34</td>
+    <td>Eka Prassetia</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User ini melakukan deposit Transfer beda nama ke BCA sehingga depositnya perlu kami kembalikan ke rekening yang melakukan transfer tolong minta data - data user tersebut untuk di Refund. 
+
+===============================================
+
+nama lengkap pengirim : CV Pranatya abadi
+nama bank pengirim : Maybank
+nomor rekening bank pengirim : 2735000384</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Pending" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">4093083990</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#FCF1DA;color:#D69A1F"><span style="width:5px;height:5px;border-radius:50%;background:#D69A1F;display:inline-block;"></span>Pending</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Muhammad Fadillah</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp3.000.206</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">5/8/2026 17:15</td>
+    <td>Eka Prassetia</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User ini melakukan deposit ke Mandiri Reku tetapi tetapi pada mutasi tidak ada namanya, boleh informasikan ke usernya untuk melapirkan bukti transfer yang memperlihatkan nama user tsersbut dan nominal yang sesuai.</td>
+    <td><div style="background:#E0F7F4;border-left:3px solid #00B89A;border-radius:7px;padding:5px 9px;font-size:12px;max-width:210px;white-space:pre-wrap;word-break:break-word;">Deposit ke Mandiri tidak ada nama pada mutasi sedang di follow up</div></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2923685906</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Gunawan Hasto Wibowo.se</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp3.500.000</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">4/8/2026 21:03</td>
+    <td>Syafrizal</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">guys, minta tolong email ke user untuk submit deposit IDR sesuai dengan nominal yang di tranfer, karena user submit depo BCA sebesar Rp3.000.300, namun dana yang masuk ke Bank BCA kita sebesar Rp3.500.000 terima kasih</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">535516343</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Warindi</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp2.500.753</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">4/8/2026 20:42</td>
+    <td>Syafrizal</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User ini deposit ke BCA tapi namanya ga muncul di mutasi, tolong mintain bukti tf nya ya.
+Thank you</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2772572048</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Andi Wijaya</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp5.000.444</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">4/8/2026 15:31</td>
+    <td>Aldy Sanotona Gulo</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User ini deposit ke mandiri tapi namanya ga muncul di mutasi sepertinya tf melalui ATM Link, tolong mintain bukti tf nya ya.
+Thank you</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit USD">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2482401833</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Shella Rayaindah Tjahjani</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp160</td>
+    <td>USD</td>
+    <td style="white-space:nowrap;">4/8/2026 09:33</td>
+    <td>Ahmad Dodi</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">Guys tolong kirim tiket ke user ini untuk submit Depo USD sesuai yang dia transfer yaitu 160 USD, saat ini user tersebut submitnya 200 USD tolong disubmit kembali ya. Terima kasih</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Refund IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2981977254</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Abdul Malik</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp3.199.278</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">3/8/2026 14:32</td>
+    <td>Candice Sherly</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User lakukan transfer bank senilai Rp3.199.278 ke BCA Reku namun dari rekening beda nama A/N RENDI ALPIANDO tolong mintakan nomor rekening bank, nama lengkap pengirim, dan bukti transfer agar bisa diproses Refund IDR nya, terima kasih.</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">2772572048</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Andi Wijaya</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp7.501.000</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">3/8/2026 14:19</td>
+    <td>Candice Sherly</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User melakukan transfer ke Bank Mandiri Reku senilai Rp7.501.000,- namun submit form beda nominal, tolong arahkan user untuk submit Form Deposit IDR dengan nominal sesuai yang di transfer ya</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Refund IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">1859993423</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Rionaldi Low</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp25.000.268</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">3/8/2026 13:52</td>
+    <td>Candice Sherly</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User lakukan transfer bank senilai Rp25.000.268 ke BCA Reku namun dari rekening beda nama A/N FENNY HANDAYANG tolong mintakan nomor rekening bank, nama lengkap pengirim, dan bukti transfer agar bisa diproses Refund IDR nya, terima kasih.</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Done" data-cat="Refund IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">900274948</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#E2F7F2;color:#0E9E86"><span style="width:5px;height:5px;border-radius:50%;background:#0E9E86;display:inline-block;"></span>Done</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Istiqomah</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp5.000.280</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">2/8/2026 13:41</td>
+    <td>Candice Sherly</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User lakukan transfer bank senilai Rp5.000.280 ke BCA Reku namun dari rekening beda nama A/N ARGATRISNA SADIFIS tolong mintakan nomor rekening bank, nama lengkap pengirim, dan bukti transfer agar bisa diproses Refund IDR nya, terima kasih.</td>
+    <td><span style="color:#9BA8BC;font-style:italic;font-size:11.5px;">—</span></td>
+  </tr><tr data-status="Pending" data-cat="Deposit IDR">
+    <td style="font-family:monospace;font-size:11.5px;white-space:nowrap;">1369271883</td>
+    <td><span style="display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#FCF1DA;color:#D69A1F"><span style="width:5px;height:5px;border-radius:50%;background:#D69A1F;display:inline-block;"></span>Pending</span></td>
+    <td style="font-weight:600;white-space:nowrap;">Muhammad Bintang Nugraha Putra Hadiyana</td>
+    <td style="font-family:monospace;text-align:right;white-space:nowrap;">Rp300.000</td>
+    <td>IDR</td>
+    <td style="white-space:nowrap;">2/8/2026 12:13</td>
+    <td>Candice Sherly</td>
+    <td style="max-width:240px;overflow:hidden;text-overflow:ellipsis;">User transfer ke Bank Mandiri Reku senilai Rp300.000,- tolong mintakan bukti transfer yang tertera nama jelas agar bisa dibantu submit manual</td>
+    <td><div style="background:#E0F7F4;border-left:3px solid #00B89A;border-radius:7px;padding:5px 9px;font-size:12px;max-width:210px;white-space:pre-wrap;word-break:break-word;">Sedang dilakukan follow up nama pada mutasi tidak tertera</div></td>
+  </tr></tbody>
+    </table>
+    <div class="no-result" id="st-empty" style="display:none;">Tidak ada case yang cocok dengan filter ini.</div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+/* ---- Tab navigation ---- */
+function sw(id,btn){
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
+  document.getElementById('v-'+id).classList.add('on');
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+}
+
+/* ---- Combined filter engine ---- */
+const csFilter = { status:'', cat:'' };
+const stFilter = { status:'', cat:'' };
+
+function applyFilter(tableId, filter, infoId, emptyId){
+  const rows = document.querySelectorAll('#'+tableId+' tbody tr[data-status]');
+  let visible = 0;
+  rows.forEach(row => {
+    const stMatch  = !filter.status || row.dataset.status === filter.status;
+    const catMatch = !filter.cat    || row.dataset.cat    === filter.cat;
+    const show     = stMatch && catMatch;
+    row.style.display = show ? '' : 'none';
+    if(show) visible++;
+  });
+  const labels = [];
+  if(filter.cat)    labels.push(filter.cat);
+  if(filter.status) labels.push(filter.status);
+  document.getElementById(infoId).textContent = 'Menampilkan ' + visible + ' case' + (labels.length ? ' · ' + labels.join(' · ') : '');
+  document.getElementById(emptyId).style.display = visible===0 ? 'block' : 'none';
+  document.getElementById(tableId).style.display  = visible===0 ? 'none'  : '';
+}
+
+/* Status filter — CS */
+document.querySelectorAll('#cs-seg .sb').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#cs-seg .sb').forEach(b=>b.classList.remove('on'));
+    btn.classList.add('on');
+    csFilter.status = btn.dataset.status;
+    applyFilter('cs-tbl', csFilter, 'cs-info', 'cs-empty');
+  });
+});
+
+/* Status filter — ST */
+document.querySelectorAll('#st-seg .sb').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#st-seg .sb').forEach(b=>b.classList.remove('on'));
+    btn.classList.add('on');
+    stFilter.status = btn.dataset.status;
+    applyFilter('st-tbl', stFilter, 'st-info', 'st-empty');
+  });
+});
+
+/* Category filter — CS */
+document.querySelectorAll('#cs-cat-pills .cp').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#cs-cat-pills .cp').forEach(b=>b.classList.remove('on'));
+    btn.classList.add('on');
+    csFilter.cat = btn.dataset.cat;
+    applyFilter('cs-tbl', csFilter, 'cs-info', 'cs-empty');
+  });
+});
+
+/* Category filter — ST */
+document.querySelectorAll('#st-cat-pills .cp').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#st-cat-pills .cp').forEach(b=>b.classList.remove('on'));
+    btn.classList.add('on');
+    stFilter.cat = btn.dataset.cat;
+    applyFilter('st-tbl', stFilter, 'st-info', 'st-empty');
+  });
+});
+</script>
+</body>
+</html>
